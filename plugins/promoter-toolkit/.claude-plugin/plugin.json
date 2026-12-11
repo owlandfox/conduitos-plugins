@@ -1,0 +1,23 @@
+{
+  "name": "promoter-toolkit",
+  "version": "0.1.0",
+  "description": "Electronic music promoter toolkit: research lineups with ConduitOS chart and audience data, budget a show to break-even, draft artist offers, settle the night and write the announcement.",
+  "author": {
+    "name": "ConduitXR",
+    "url": "https://www.conduitos.app"
+  },
+  "homepage": "https://www.conduitos.app/connector",
+  "repository": "https://github.com/owlandfox/conduitos-plugins",
+  "license": "MIT",
+  "keywords": [
+    "music",
+    "events",
+    "promoter",
+    "booking",
+    "dj",
+    "electronic-music",
+    "ticketing",
+    "budget"
+  ],
+  "privacyPolicyUrl": "https://www.conduitos.app/privacy"
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "conduitos": {
+      "type": "http",
+      "url": "https://www.conduitos.app/mcp"
+    }
+  }
+}

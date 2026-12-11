@@ -1,0 +1,14 @@
+{
+  "name": "conduitos",
+  "owner": { "name": "ConduitXR", "url": "https://www.conduitos.app" },
+  "metadata": { "description": "ConduitOS plugins for electronic music promoters and bookers." },
+  "plugins": [
+    {
+      "name": "promoter-toolkit",
+      "source": "./plugins/promoter-toolkit",
+      "description": "Lineup research with ConduitOS data, show budgets, artist offers, settlement and announcements.",
+      "version": "0.1.0",
+      "category": "productivity"
+    }
+  ]
+}
